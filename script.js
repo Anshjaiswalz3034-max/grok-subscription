@@ -1,8 +1,8 @@
 const timer = document.getElementById("timer");
 const message = document.getElementById("timer-message");
 
-const KEY = "grok_demo_deadline";
-const DURATION = 24 * 60 * 60 * 1000;
+const KEY = "grok_demo_deadline_2h_v2";
+const DURATION = 2 * 60 * 60 * 1000;
 
 let deadline = Number(localStorage.getItem(KEY));
 
